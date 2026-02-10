@@ -1,0 +1,4 @@
+
+ guru:{marks:60}
+ ananth:{marks:80}
+ mallik:{marks:90}

@@ -1,0 +1,8 @@
+Name: Alice, Goal: Complete Python project
+Name: Bob, Goal: Review code and test
+Name: Charlie, Goal: Study data structures
+Name: guru, Goal: performaing task
+Name: & "D:/DAILY TASKS/day 6/.venv/Scripts/python.exe" "d:/DAILY TASKS/day 6/read_students.py", Goal: cls'
+Name: Alice, Goal: Learn Python
+Name: Bob, Goal: Complete project
+Name: Charlie, Goal: Review code
